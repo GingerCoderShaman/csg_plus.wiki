@@ -37,7 +37,7 @@ you are able to delete nodes, and select a line direction to merge all lines to
 
 
 ## Line Tools
-The line tools are Selector, Line creator, and a line deletor.
+The line tools are Selector, Line creator, and a line deletion.
 <img width="1178" height="624" alt="image" src="https://github.com/user-attachments/assets/00ee1af5-64a3-4e22-b899-800119927839" />
 
 ## Line Selector Tool
@@ -52,7 +52,7 @@ simply select a line, or a point, and select another line or point across an con
 <img width="1183" height="632" alt="image" src="https://github.com/user-attachments/assets/0c01c622-af9b-4714-9d03-985961b2e9d9" />
 
 
-### Line deletor tool
+### Line deletion tool
 simply delete click a line to delete.
 <img width="1180" height="627" alt="image" src="https://github.com/user-attachments/assets/770ad996-8e60-430e-ae4e-540b7ffd1241" />
 <img width="1183" height="632" alt="image" src="https://github.com/user-attachments/assets/653fc212-24c5-452e-b113-3bef064365f6" />
@@ -60,7 +60,42 @@ simply delete click a line to delete.
 
 
 ## Face Tools
+Face selector tools consist of two major tools. a Face editor Tool, and a face Painter tool. both tools give access to the same options
 
+### Face Options
+face options are properties for a face texture or other features.
+<img width="1586" height="681" alt="image" src="https://github.com/user-attachments/assets/782d8e08-81c5-480e-a641-19d8f8aeaa67" />
+<img width="1586" height="681" alt="image" src="https://github.com/user-attachments/assets/054dd204-5f5b-4de1-bba8-1e0da9ba14cd" />
+
+
+### Face Selector Tool
+the face selector tool will open the options for the selected face, and let you select options that edit the face, or move around the face similar to the point and line selector tools.
+<img width="1586" height="625" alt="image" src="https://github.com/user-attachments/assets/c797ea21-ec8e-4f9a-8bd1-0399e10e2285" />
+
+
+### Face Painter Tool
+the face painter tool will pain set properties onto faces you select
+<img width="1586" height="625" alt="image" src="https://github.com/user-attachments/assets/04eea832-3621-4fe3-b33e-1604ccc4a83d" />
+<img width="1586" height="625" alt="image" src="https://github.com/user-attachments/assets/2be979d0-e2a7-4c36-9247-522602985983" />
 
 
 ## CSGCreator Tools
+CSG creator tool adds two ways to create CSGPlusMeshes directly into the scene, simply click on cube or Cylinder option and drag them into the world.
+<img width="1586" height="625" alt="image" src="https://github.com/user-attachments/assets/24a9c5fc-e3d0-4349-9fde-857d236fe054" />
+<img width="1586" height="625" alt="image" src="https://github.com/user-attachments/assets/29bdf1c3-4eaa-4f05-8143-05d97e88b702" />
+
+
+### creating onto the base world (using the Cube, any creator tool can do this)
+<img width="1183" height="632" alt="image" src="https://github.com/user-attachments/assets/feacf760-d2c7-45f4-b931-51d1bafef090" />
+<img width="1183" height="632" alt="image" src="https://github.com/user-attachments/assets/409cc6e8-0f50-4624-b2d6-654e6a1a09e7" />
+<img width="1183" height="632" alt="image" src="https://github.com/user-attachments/assets/bd634020-08dc-46d6-8913-808551ae58f9" />
+<img width="1183" height="632" alt="image" src="https://github.com/user-attachments/assets/a838cee9-d841-4bf5-82e5-a98369a1354f" />
+<img width="1183" height="632" alt="image" src="https://github.com/user-attachments/assets/973e0c32-964f-4501-bb03-1f9dcf8b0589" />
+
+### creating on other objects (using the Cylinder, any creator tool can do this)
+you are able to create objects directly onto others.
+<img width="1183" height="632" alt="image" src="https://github.com/user-attachments/assets/1b295b5c-8c60-4847-97b3-9b2e2d75749c" />
+<img width="1183" height="632" alt="image" src="https://github.com/user-attachments/assets/c6d32c7b-1149-4edf-ab72-cd5af06fb6d9" />
+<img width="1183" height="632" alt="image" src="https://github.com/user-attachments/assets/b06e641e-e181-4bc3-b2c8-11a8d0c51966" />
+<img width="1183" height="632" alt="image" src="https://github.com/user-attachments/assets/f17cd3fc-145a-4bb1-ad40-56600d73cb02" />
+
