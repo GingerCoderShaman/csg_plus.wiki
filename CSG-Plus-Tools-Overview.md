@@ -81,9 +81,6 @@ the face painter tool will pain set properties onto faces you select
 
 ## CSGCreator Tools
 CSG creator tool adds two ways to create CSGPlusMeshes directly into the scene, simply click on cube or Cylinder option and drag them into the world.
-<img width="1586" height="625" alt="image" src="https://github.com/user-attachments/assets/24a9c5fc-e3d0-4349-9fde-857d236fe054" />
-<img width="1586" height="625" alt="image" src="https://github.com/user-attachments/assets/29bdf1c3-4eaa-4f05-8143-05d97e88b702" />
-
 
 ### creating onto the base world (using the Cube, any creator tool can do this)
 <img width="1183" height="632" alt="image" src="https://github.com/user-attachments/assets/feacf760-d2c7-45f4-b931-51d1bafef090" />
