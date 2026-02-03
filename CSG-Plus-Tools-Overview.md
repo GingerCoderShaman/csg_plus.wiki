@@ -48,14 +48,13 @@ simply select a yellow line, and drag it the direction you want to. CSG consiste
 ### Line Creator Tool
 simply select a line, or a point, and select another line or point across an connecting face to create a new line
 <img width="1180" height="627" alt="image" src="https://github.com/user-attachments/assets/15e3347b-82f6-4ab4-8a92-07e59555b286" />
-<img width="1183" height="632" alt="image" src="https://github.com/user-attachments/assets/b6c6020a-a134-4d42-a210-d216a891aac8" />
+<img width="1184" height="625" alt="image" src="https://github.com/user-attachments/assets/1452d8f7-3e0d-476c-ab7a-b2b1a36a785a" />
 <img width="1183" height="632" alt="image" src="https://github.com/user-attachments/assets/0c01c622-af9b-4714-9d03-985961b2e9d9" />
 
 
 ### Line deletion tool
 simply delete click a line to delete.
 <img width="1180" height="627" alt="image" src="https://github.com/user-attachments/assets/770ad996-8e60-430e-ae4e-540b7ffd1241" />
-<img width="1184" height="925" alt="image" src="https://github.com/user-attachments/assets/1452d8f7-3e0d-476c-ab7a-b2b1a36a785a" />
 <img width="1183" height="632" alt="image" src="https://github.com/user-attachments/assets/d5675ca8-c566-4f3d-ac90-2a6fece167ea" />
 
 
