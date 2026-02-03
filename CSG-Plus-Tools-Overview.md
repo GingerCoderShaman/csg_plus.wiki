@@ -20,5 +20,8 @@ CSG Node editor mode will allow you to select nodes, and edit CSGPlus objects dy
 
 ### Node Selector
 CSGPlus points can be edited dynamically. and you can select and move nodes around. CSGPlus will maintain object coherency but you are generally free to edit things.
+<img width="1178" height="924" alt="image" src="https://github.com/user-attachments/assets/87695dec-9add-4054-93e8-9743284dacf5" />
 <img width="1178" height="624" alt="image" src="https://github.com/user-attachments/assets/67677069-6f0c-48a7-b2e0-0b421a23dbd5" />
 
+### Point Creator Tool
+<img width="1178" height="924" alt="image" src="https://github.com/user-attachments/assets/ca42092f-19a5-458b-ba2b-fe26ede19933" />
