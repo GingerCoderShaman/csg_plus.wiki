@@ -24,4 +24,4 @@ CSGPlus points can be edited dynamically. and you can select and move nodes arou
 <img width="1178" height="624" alt="image" src="https://github.com/user-attachments/assets/67677069-6f0c-48a7-b2e0-0b421a23dbd5" />
 
 ### Point Creator Tool
-<img width="1178" height="924" alt="image" src="https://github.com/user-attachments/assets/ca42092f-19a5-458b-ba2b-fe26ede19933" />
+<img width="1178" height="624" alt="image" src="https://github.com/user-attachments/assets/ca42092f-19a5-458b-ba2b-fe26ede19933" />
