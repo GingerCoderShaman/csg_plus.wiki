@@ -18,10 +18,19 @@ and the object is converted
 CSG Node editor mode will allow you to select nodes, and edit CSGPlus objects dynamically.
 <img width="1178" height="624" alt="image" src="https://github.com/user-attachments/assets/fd880061-5667-407d-ac8f-ac5e42881f9e" />
 
-### Node Selector
+### Point Selector
 CSGPlus points can be edited dynamically. and you can select and move nodes around. CSGPlus will maintain object coherency but you are generally free to edit things.
 <img width="1178" height="624" alt="image" src="https://github.com/user-attachments/assets/87695dec-9add-4054-93e8-9743284dacf5" />
 <img width="1178" height="624" alt="image" src="https://github.com/user-attachments/assets/67677069-6f0c-48a7-b2e0-0b421a23dbd5" />
 
 ### Point Creator Tool
+you are able to add nodes dynamically onto the CSGPlusMesh with the Point Creator Tool
 <img width="1178" height="624" alt="image" src="https://github.com/user-attachments/assets/ca42092f-19a5-458b-ba2b-fe26ede19933" />
+<img width="1178" height="624" alt="image" src="https://github.com/user-attachments/assets/de0b34a8-bb51-4fd8-ae8c-aefe8efa3a03" />
+
+### Node Delete Tool
+you are able to delete nodes, and select a line direction to merge all lines to
+<img width="1178" height="624" alt="image" src="https://github.com/user-attachments/assets/8e14d3aa-73e9-4e1c-823d-c8f0f9c1f447" />
+<img width="1178" height="624" alt="image" src="https://github.com/user-attachments/assets/8c0de890-7c0f-4610-acf9-0e36217137e8" />
+<img width="1178" height="624" alt="image" src="https://github.com/user-attachments/assets/3259996e-862c-4e87-bb4b-e207e0b72882" />
+<img width="1178" height="624" alt="image" src="https://github.com/user-attachments/assets/e72453f9-9172-4bc0-89d5-f1c8ef3bd239" />
