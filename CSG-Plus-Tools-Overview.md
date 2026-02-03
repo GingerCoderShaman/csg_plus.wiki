@@ -55,7 +55,7 @@ simply select a line, or a point, and select another line or point across an con
 ### Line deletion tool
 simply delete click a line to delete.
 <img width="1180" height="627" alt="image" src="https://github.com/user-attachments/assets/770ad996-8e60-430e-ae4e-540b7ffd1241" />
-<img width="1183" height="632" alt="image" src="https://github.com/user-attachments/assets/653fc212-24c5-452e-b113-3bef064365f6" />
+<img width="1184" height="925" alt="image" src="https://github.com/user-attachments/assets/1452d8f7-3e0d-476c-ab7a-b2b1a36a785a" />
 <img width="1183" height="632" alt="image" src="https://github.com/user-attachments/assets/d5675ca8-c566-4f3d-ac90-2a6fece167ea" />
 
 
