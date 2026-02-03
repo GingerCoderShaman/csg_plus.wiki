@@ -36,15 +36,31 @@ you are able to delete nodes, and select a line direction to merge all lines to
 <img width="1178" height="624" alt="image" src="https://github.com/user-attachments/assets/e72453f9-9172-4bc0-89d5-f1c8ef3bd239" />
 
 
-# Line Tools
+## Line Tools
+The line tools are Selector, Line creator, and a line deletor.
 <img width="1178" height="624" alt="image" src="https://github.com/user-attachments/assets/00ee1af5-64a3-4e22-b899-800119927839" />
 
 ## Line Selector Tool
-
+simply select a yellow line, and drag it the direction you want to. CSG consistency must be maintained so it will not allow impossible shapes.
 <img width="1178" height="624" alt="image" src="https://github.com/user-attachments/assets/55dc9e7e-9a35-4030-9d42-4c7c6a5345b2" />
 <img width="1178" height="624" alt="image" src="https://github.com/user-attachments/assets/0b868dec-205f-4e72-842d-a72e5744c325" />
 
+### Line Creator Tool
+simply select a line, or a point, and select another line or point across an connecting face to create a new line
+<img width="1180" height="627" alt="image" src="https://github.com/user-attachments/assets/15e3347b-82f6-4ab4-8a92-07e59555b286" />
+<img width="1183" height="632" alt="image" src="https://github.com/user-attachments/assets/b6c6020a-a134-4d42-a210-d216a891aac8" />
+<img width="1183" height="632" alt="image" src="https://github.com/user-attachments/assets/0c01c622-af9b-4714-9d03-985961b2e9d9" />
 
-# Face Tools
 
-# CSGCreator Tools
+### Line deletor tool
+simply delete click a line to delete.
+<img width="1180" height="627" alt="image" src="https://github.com/user-attachments/assets/770ad996-8e60-430e-ae4e-540b7ffd1241" />
+<img width="1183" height="632" alt="image" src="https://github.com/user-attachments/assets/653fc212-24c5-452e-b113-3bef064365f6" />
+<img width="1183" height="632" alt="image" src="https://github.com/user-attachments/assets/d5675ca8-c566-4f3d-ac90-2a6fece167ea" />
+
+
+## Face Tools
+
+
+
+## CSGCreator Tools
