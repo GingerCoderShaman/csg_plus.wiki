@@ -34,3 +34,17 @@ you are able to delete nodes, and select a line direction to merge all lines to
 <img width="1178" height="624" alt="image" src="https://github.com/user-attachments/assets/8c0de890-7c0f-4610-acf9-0e36217137e8" />
 <img width="1178" height="624" alt="image" src="https://github.com/user-attachments/assets/3259996e-862c-4e87-bb4b-e207e0b72882" />
 <img width="1178" height="624" alt="image" src="https://github.com/user-attachments/assets/e72453f9-9172-4bc0-89d5-f1c8ef3bd239" />
+
+
+# Line Tools
+<img width="1178" height="624" alt="image" src="https://github.com/user-attachments/assets/00ee1af5-64a3-4e22-b899-800119927839" />
+
+## Line Selector Tool
+
+<img width="1178" height="624" alt="image" src="https://github.com/user-attachments/assets/55dc9e7e-9a35-4030-9d42-4c7c6a5345b2" />
+<img width="1178" height="624" alt="image" src="https://github.com/user-attachments/assets/0b868dec-205f-4e72-842d-a72e5744c325" />
+
+
+# Face Tools
+
+# CSGCreator Tools
