@@ -47,16 +47,17 @@ simply select a yellow line, and drag it the direction you want to. CSG consiste
 
 ### Line Creator Tool
 simply select a line, or a point, and select another line or point across an connecting face to create a new line
-<img width="1180" height="627" alt="image" src="https://github.com/user-attachments/assets/15e3347b-82f6-4ab4-8a92-07e59555b286" />
-<img width="1184" height="625" alt="image" src="https://github.com/user-attachments/assets/1452d8f7-3e0d-476c-ab7a-b2b1a36a785a" />
-<img width="1183" height="632" alt="image" src="https://github.com/user-attachments/assets/0c01c622-af9b-4714-9d03-985961b2e9d9" />
+<img width="1184" height="625" alt="image" src="https://github.com/user-attachments/assets/6ec95d9e-dfb3-430d-9c16-2eb0d8592987" />
+<img width="1184" height="625" alt="image" src="https://github.com/user-attachments/assets/82d792a6-4665-496c-ae6c-262b7b504d55" />
+<img width="1184" height="625" alt="image" src="https://github.com/user-attachments/assets/92bf0ed2-9b48-4ecd-a6cf-9da76d794f1f" />
+<img width="1184" height="625" alt="image" src="https://github.com/user-attachments/assets/4f443944-580b-4d62-ac00-82429e9b9554" />
 
 
 ### Line deletion tool
 simply delete click a line to delete.
-<img width="1180" height="627" alt="image" src="https://github.com/user-attachments/assets/770ad996-8e60-430e-ae4e-540b7ffd1241" />
-<img width="1183" height="632" alt="image" src="https://github.com/user-attachments/assets/d5675ca8-c566-4f3d-ac90-2a6fece167ea" />
-
+<img width="1184" height="625" alt="image" src="https://github.com/user-attachments/assets/9babf12b-9808-4cc8-ba78-99432aff4657" />
+<img width="1184" height="625" alt="image" src="https://github.com/user-attachments/assets/8207f220-31ce-48bb-94a7-251433a320df" />
+<img width="1184" height="625" alt="image" src="https://github.com/user-attachments/assets/6c3bd818-8dcd-4ae0-849b-3ebbd142705c" />
 
 ## Face Tools
 Face selector tools consist of two major tools. a Face editor Tool, and a face Painter tool. both tools give access to the same options
