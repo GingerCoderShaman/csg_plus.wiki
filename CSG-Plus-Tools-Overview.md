@@ -64,8 +64,8 @@ Face selector tools consist of two major tools. a Face editor Tool, and a face P
 
 ### Face Options
 face options are properties for a face texture or other features.
-<img width="1586" height="681" alt="image" src="https://github.com/user-attachments/assets/782d8e08-81c5-480e-a641-19d8f8aeaa67" />
-<img width="1586" height="681" alt="image" src="https://github.com/user-attachments/assets/054dd204-5f5b-4de1-bba8-1e0da9ba14cd" />
+<img width="1586" height="625" alt="image" src="https://github.com/user-attachments/assets/782d8e08-81c5-480e-a641-19d8f8aeaa67" />
+<img width="1586" height="625" alt="image" src="https://github.com/user-attachments/assets/054dd204-5f5b-4de1-bba8-1e0da9ba14cd" />
 
 
 ### Face Selector Tool
